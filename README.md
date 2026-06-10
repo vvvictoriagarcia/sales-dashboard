@@ -29,5 +29,5 @@
 
 <h2>Live demo</h2>
 
-<p><a href="[https://TU_URL.streamlit.app](https://mjem99cyidscau9vulmgqm.streamlit.app/)">View the live dashboard →</a></p>
+<p><a href="https://mjem99cyidscau9vulmgqm.streamlit.app/">View the live dashboard →</a></p>
 
