@@ -30,4 +30,7 @@
 <h2>Live demo</h2>
 
 <p><a href="https://mjem99cyidscau9vulmgqm.streamlit.app/">View the live dashboard →</a></p>
+<img width="1919" height="918" alt="image" src="https://github.com/user-attachments/assets/808c7163-74c0-4781-b98e-fb812caa9c1d" />
+<img width="1919" height="923" alt="image" src="https://github.com/user-attachments/assets/889d2ef7-7254-4346-9ceb-e76d71f17195" />
+<img width="1919" height="924" alt="image" src="https://github.com/user-attachments/assets/93d971dc-0224-4a6c-b642-927881d1c38c" />
 
